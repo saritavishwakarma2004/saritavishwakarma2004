@@ -1,6 +1,11 @@
 <h1 align="center">Hi 👋, I'm Sarita Vishwakarma</h1>
 <h3 align="center">MERN Stack Developer | B.Tech CS '26 from India 💻✨</h3>
 
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=450&lines=MERN+Stack+Developer;React.js+Enthusiast;Problem+Solver;B.Tech+CS+'26+Student" alt="Typing SVG" />
+</p>
+
 ### 🚀 About Me
 - 🔭 Currently building full-stack projects with **React.js, Node.js, Express.js & MongoDB**
 - 🌱 Exploring backend architecture, REST APIs & modern web development
