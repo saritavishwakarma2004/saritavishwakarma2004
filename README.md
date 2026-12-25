@@ -2,7 +2,7 @@
 <h3 align="center">MERN Stack Developer | B.Tech CS '26 from India 💻✨</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=saritavishwakarma2004&label=Profile%20views&color=0e75b6&style=flat" alt="saritavishwakarma2004" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=450&lines=MERN+Stack+Developer;React.js+Enthusiast;Problem+Solver;B.Tech+CS+'26+Student" alt="Typing SVG" />
 </p>
 
 ---
